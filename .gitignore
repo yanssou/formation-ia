@@ -1,0 +1,30 @@
+# --- macOS ---
+.DS_Store
+
+# --- Java / Maven ---
+target/
+*.class
+*.log
+hs_err_pid*
+!.mvn/wrapper/maven-wrapper.jar
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Node / Angular (frontend à venir) ---
+node_modules/
+dist/
+.angular/
+coverage/
+
+# --- Secrets & config locale (ne jamais committer de clé d'API) ---
+.env
+.env.*
+!.env.example
+*.local.yml
+*.local.yaml
+*.local.properties
