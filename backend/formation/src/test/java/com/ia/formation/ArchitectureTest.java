@@ -11,5 +11,5 @@ public class ArchitectureTest {
     @ArchTest
     static final ArchRule domain_ne_depend_pas_des_frameworks = 
         ArchRuleDefinition.noClasses().that().resideInAPackage("..domain..")
-        .should().dependOnClassesThat().resideInAnyPackage("org.springframework..", "tools.jackson..", "com.fasterxml.."); //should -> une de ces conditions, andShould -> toutes les conditions doivent être réunies
+        .should().dependOnClassesThat().resideInAnyPackage("org.springframework..", "tools.jackson..", "com.fasterxml.."); //inanypackage -> une de ces conditions, andShould -> toutes les conditions doivent être réunies
 }
